@@ -8,6 +8,7 @@ parallel-jobs = 1
 
 # Morphe patches
 patches-source = "MorpheApp/morphe-patches"
+# patches-version = "latest"
 patches-version = "v2.6.0-dev.13"
 
 [YouTube-Morphe]
