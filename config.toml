@@ -6,41 +6,47 @@ parallel-jobs = 1
 
 # you can use rvmm-config-gen to generate a config
 
+# Morphe patches
+patches-source = "MorpheApp/morphe-patches"
+patches-version = "2.6.0-dev.13"
+
 [YouTube-Morphe]
 app-name = "YouTube"
-build-mode = "both"
+# build-mode = "both"
+build-mode = "module"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
 
 [Music-Morphe]
 app-name = "Music"
-build-mode = "both"
+# build-mode = "both"
+build-mode = "module"
 arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 enable-update-checks = true
 
-[Reddit-Morphe]
-app-name = "Reddit"
-build-mode = "apk"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
-dpi = "120-640dpi"
-enable-update-checks = true
+# [Reddit-Morphe]
+# app-name = "Reddit"
+# build-mode = "apk"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
+# archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
+# dpi = "120-640dpi"
+# enable-update-checks = true
 
-[GooglePhotos]
-build-mode = "both"
-patches-source = "RookieEnough/De-Vanced"
-rv-brand = "DeVanced"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
-enable-update-checks = true
+# [GooglePhotos]
+# build-mode = "both"
+# patches-source = "RookieEnough/De-Vanced"
+# rv-brand = "DeVanced"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
+# archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
+# enable-update-checks = true
 
-[Twitter]
-patches-source = "crimera/piko"
-patches-version = "dev"
-rv-brand = "Piko"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
-included-patches = "'NewX: Restore Twitter branding'"
-enable-update-checks = true
+# [Twitter]
+# patches-source = "crimera/piko"
+# patches-version = "dev"
+# rv-brand = "Piko"
+# archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
+# included-patches = "'NewX: Restore Twitter branding'"
+# enable-update-checks = true
