@@ -7,9 +7,9 @@ parallel-jobs = 1
 # you can use rvmm-config-gen to generate a config
 
 # Morphe patches
-patches-source = "MorpheApp/morphe-patches"
+# patches-source = "MorpheApp/morphe-patches"
 # patches-version = "latest"
-patches-version = "v2.6.0-dev.13"
+# patches-version = "v2.6.0-dev.13"
 
 [YouTube-Morphe]
 app-name = "YouTube"
@@ -18,7 +18,7 @@ build-mode = "module"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
-version = "21.47.483"
+# version = "21.47.483"
 
 [Music-Morphe]
 app-name = "Music"
@@ -28,7 +28,7 @@ arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 enable-update-checks = true
-version = "9.47.52"
+# version = "9.47.52"
 
 # [Reddit-Morphe]
 # app-name = "Reddit"
