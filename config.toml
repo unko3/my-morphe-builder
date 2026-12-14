@@ -18,6 +18,7 @@ build-mode = "module"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
+version = "21.47.483"
 
 [Music-Morphe]
 app-name = "Music"
@@ -27,6 +28,7 @@ arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 enable-update-checks = true
+version = "9.47.52"
 
 # [Reddit-Morphe]
 # app-name = "Reddit"
