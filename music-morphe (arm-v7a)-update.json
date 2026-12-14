@@ -1,6 +1,6 @@
 {
-  "version": "v9.47.52 (patches dev.13.mpp)",
-  "versionCode": 3,
-  "zipUrl": "https://github.com/unko3/my-morphe-builder/releases/download/3/music-morphe-module-v9.47.52-arm-v7a.zip",
+  "version": "v9.35.54 (patches 2.5.0.mpp)",
+  "versionCode": 4,
+  "zipUrl": "https://github.com/unko3/my-morphe-builder/releases/download/4/music-morphe-module-v9.35.54-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/unko3/my-morphe-builder/update/build.md"
 }
